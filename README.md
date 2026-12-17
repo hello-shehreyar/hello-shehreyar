@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hey, I'm Shehreyar 👋
 
-<!--
-**hello-shehreyar/hello-shehreyar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring **Backend Developer** interested in building useful software, APIs and developer tools.
 
-Here are some ideas to get you started:
+I'm currently learning **JavaScript, Python and Backend Development**, while exploring AI tools to build better software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What I care about
+
+- Writing clean, maintainable code.
+- Building useful software that solves real problems.
+- Learning backend development and system design.
+- Working with APIs, databases and automation.
+- Exploring AI-powered tools and integrations.
+- Improving through building real-world projects.
